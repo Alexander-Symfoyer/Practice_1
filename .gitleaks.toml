@@ -1,0 +1,28 @@
+# Rules for the secret scanner (.github/workflows/secret-scan.yml).
+# The default rules miss Wi-Fi passwords and Blynk tokens, so they are added here.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "wifi-password"
+description = "Wi-Fi password written in the code. Move it to secrets.h"
+regex = '''(?i)\b(?:wifi_?)?pass(?:word)?(?:\[\])?(?:\s*=\s*|[ \t]+)"([^"\n]{8,})"'''
+secretGroup = 1
+path = '''\.(?:ino|h|cpp)$'''
+
+[[rules]]
+id = "blynk-begin-password"
+description = "Wi-Fi password written inside Blynk.begin(). Move it to secrets.h"
+regex = '''Blynk\.begin\([^,\n]+,\s*[^,\n]+,\s*"([^"\n]{8,})"'''
+secretGroup = 1
+path = '''\.(?:ino|h|cpp)$'''
+
+[[rules]]
+id = "blynk-auth-token"
+description = "Blynk token written in the code. Move it to secrets.h"
+regex = '''BLYNK_AUTH_TOKEN\s+"([A-Za-z0-9_-]{32})"'''
+secretGroup = 1
+
+[[allowlists]]
+description = "Example code that comes with downloaded Arduino libraries"
+paths = ['''^Engineering/[^/]+/libraries/''']
