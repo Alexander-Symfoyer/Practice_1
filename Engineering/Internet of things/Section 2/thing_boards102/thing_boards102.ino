@@ -1,3 +1,4 @@
+#include "secrets.h"
 #include <WiFi.h>
 #include <PubSubClient.h>
 #include <DHT.h>
@@ -9,10 +10,10 @@
 
 DHT dht(dht_pin, DHT22);
 
-const char* ssid = "PUNPAY";
-const char* password = "0898456212";
+const char* ssid = SECRET_WIFI_SSID;
+const char* password = SECRET_WIFI_PASSWORD;
 
-const char* access_token = "fr8PNPxmeTVfcZ3J4xtS";
+const char* access_token = SECRET_THINGSBOARD_TOKEN;
 const char* mqtt_server = "mqtt.thingsboard.cloud";
 
 WiFiClient esp_client;

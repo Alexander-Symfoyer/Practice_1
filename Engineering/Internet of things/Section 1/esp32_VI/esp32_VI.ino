@@ -1,7 +1,8 @@
+#include "secrets.h"
 #define BLYNK_PRINT            Serial
 #define BLYNK_TEMPLATE_ID     "TMPL6ee6PlLF4"
 #define BLYNK_TEMPLATE_NAME   "IOT Course basic"
-#define BLYNK_AUTH_TOKEN      "YiuY6JXTcE1pXwfHTuEa8qd-SLa6MGAu"
+#define BLYNK_AUTH_TOKEN      SECRET_BLYNK_AUTH_TOKEN
 
 #include <BlynkSimpleEsp32.h>
 
@@ -31,7 +32,7 @@ BLYNK_CONNECTED() {
 
 void setup() {
   Serial.begin(115200);
-  Blynk.begin(BLYNK_AUTH_TOKEN, "PUNPAY", "0898456212");
+  Blynk.begin(BLYNK_AUTH_TOKEN, SECRET_WIFI_SSID, SECRET_WIFI_PASSWORD);
   pinMode(32, OUTPUT);
   pinMode(33, OUTPUT);
 }

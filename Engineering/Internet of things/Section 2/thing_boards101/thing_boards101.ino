@@ -1,11 +1,12 @@
+#include "secrets.h"
 #include <WiFi.h>
 #include <PubSubClient.h>
 
 int i = 0;
-const char* ssid = "PUNPAY";
-const char* password = "0898456212";
+const char* ssid = SECRET_WIFI_SSID;
+const char* password = SECRET_WIFI_PASSWORD;
 
-const char* access_token = "fr8PNPxmeTVfcZ3J4xtS";
+const char* access_token = SECRET_THINGSBOARD_TOKEN;
 
 const char* mqtt_server = "mqtt.thingsboard.cloud";
 
