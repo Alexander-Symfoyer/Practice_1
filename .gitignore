@@ -1,0 +1,13 @@
+# Private settings: keep these on your own computer only
+secrets.h
+.env
+serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# Files made by the compiler or by Python
+*.exe
+*.o
+__pycache__/
+
+# Local database files
+*.db

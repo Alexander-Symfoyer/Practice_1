@@ -1,13 +1,15 @@
 #ifndef config_h
 #define config_h
 
-#define wifi_ssid "PUNPAY"
-#define wifi_password "0898456212"
+#include "secrets.h"
+
+#define wifi_ssid SECRET_WIFI_SSID
+#define wifi_password SECRET_WIFI_PASSWORD
 
 #define BLYNK_PRINT            Serial
 #define BLYNK_TEMPLATE_ID     "TMPL6ee6PlLF4"
 #define BLYNK_TEMPLATE_NAME   "IOT Course basic"
-#define BLYNK_AUTH_TOKEN      "YiuY6JXTcE1pXwfHTuEa8qd-SLa6MGAu"
+#define BLYNK_AUTH_TOKEN      SECRET_BLYNK_AUTH_TOKEN
 
 #define relay_1 32
 #define relay_2 33

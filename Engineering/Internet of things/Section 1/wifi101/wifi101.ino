@@ -1,7 +1,8 @@
+#include "secrets.h"
 #include <WiFi.h>
 
-const char *ssid = "PUNPAY";
-const char *password = "0898456212";
+const char *ssid = SECRET_WIFI_SSID;
+const char *password = SECRET_WIFI_PASSWORD;
 
 void setup() {
   // put your setup code here, to run once:

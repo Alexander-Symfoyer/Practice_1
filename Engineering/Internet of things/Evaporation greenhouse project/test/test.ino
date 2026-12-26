@@ -1,7 +1,8 @@
+#include "secrets.h"
 #include <WiFi.h>
 #include <PubSubClient.h>
 #include <ArduinoJson.h>
-#define ACCESS_TOKEN "9e1ylY3ArjQ282ijchJP"
+#define ACCESS_TOKEN SECRET_THINGSBOARD_TOKEN
 
 #include "DHT.h"
 #define DHTPIN 15
@@ -11,8 +12,8 @@ float targetTemperature = 30;
 float targetHumidity = 60;
 bool autoMode = true;
 
-const char* ssid = "PUNPAY";
-const char* password = "0898456212";
+const char* ssid = SECRET_WIFI_SSID;
+const char* password = SECRET_WIFI_PASSWORD;
 
 const char* mqtt_server = "mqtt.thingsboard.cloud";
 

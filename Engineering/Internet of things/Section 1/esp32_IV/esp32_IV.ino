@@ -1,3 +1,4 @@
+#include "secrets.h"
 /*************************************************************
 
   This is a simple demo of sending and receiving some data.
@@ -7,7 +8,7 @@
 /* Fill-in information from Blynk Device Info here */
 #define BLYNK_TEMPLATE_ID           "TMPL6j34bhRyZ"
 #define BLYNK_TEMPLATE_NAME         "Quickstart Template"
-#define BLYNK_AUTH_TOKEN            "Ggs5xK8qxAgjm4HyUZU-5HshmvHdbrnA"
+#define BLYNK_AUTH_TOKEN            SECRET_BLYNK_AUTH_TOKEN
 
 /* Comment this out to disable prints and save space */
 #define BLYNK_PRINT Serial
@@ -19,8 +20,8 @@
 
 // Your WiFi credentials.
 // Set password to "" for open networks.
-char ssid[] = "PUNPAY";
-char pass[] = "0898456212";
+char ssid[] = SECRET_WIFI_SSID;
+char pass[] = SECRET_WIFI_PASSWORD;
 
 BlynkTimer timer;
 
